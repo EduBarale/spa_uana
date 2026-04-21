@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-lang="pt">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Uaná — Head Spa & Terapias</title>
+  <meta name="description" content="Uaná Head Spa — Onde o cuidado vira ritual."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&family=Tenor+Sans&family=Cormorant:ital,wght@1,300;1,400&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<div class="grain" aria-hidden="true"></div>
+
+<!-- CURSOR -->
+<div class="cur" id="cur">
+  <div class="cur-inner"></div>
+</div>
+<div class="cur-ring" id="cur-ring"></div>
+<div class="progress-line" id="progress-line"></div>
+
+<!-- ══════ HEADER / NAV ══════ -->
+<header id="site-header">
+  <nav id="nav">
+    <a href="index.html" class="logo">Uaná</a>
+
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#sobre"       data-i18n="nav.sobre">Sobre</a></li>
+      <li><a href="#tratamentos" data-i18n="nav.tratamentos">Tratamentos</a></li>
+      <li><a href="#espaco"      data-i18n="nav.espaco">Espaço</a></li>
+      <li><a href="#depoimentos" data-i18n="nav.dep">Depoimentos</a></li>
+      <li><a href="#loja"        data-i18n="nav.loja">Loja</a></li>
+    </ul>
+
+    <div class="nav-right">
+      <div class="lang-switch">
+        <button class="lang-btn active" data-lang="pt">PT</button>
+        <span>·</span>
+        <button class="lang-btn" data-lang="en">EN</button>
+        <span>·</span>
+        <button class="lang-btn" data-lang="es">ES</button>
+      </div>
+      <a href="#reservar" class="btn-book" data-i18n="nav.reservar">Reservar</a>
+    </div>
+
+    <button class="burger" id="burger" aria-label="Menu">
+      <span></span><span></span>
+    </button>
+  </nav>
+</header>
+
+<!-- MOBILE MENU -->
+<div class="mobile-overlay" id="mobile-overlay">
+  <button class="mobile-close" id="mobile-close">&#x2715;</button>
+  <nav class="mobile-nav">
+    <a href="#sobre"       data-i18n="nav.sobre">Sobre</a>
+    <a href="#tratamentos" data-i18n="nav.tratamentos">Tratamentos</a>
+    <a href="#espaco"      data-i18n="nav.espaco">Espaço</a>
+    <a href="#depoimentos" data-i18n="nav.dep">Depoimentos</a>
+    <a href="#loja"        data-i18n="nav.loja">Loja</a>
+    <a href="#reservar"    data-i18n="nav.reservar" class="mobile-book">Reservar</a>
+  </nav>
+  <div class="mobile-lang">
+    <button class="lang-btn active" data-lang="pt">PT</button>
+    <button class="lang-btn" data-lang="en">EN</button>
+    <button class="lang-btn" data-lang="es">ES</button>
+  </div>
+</div>
+
+<!-- ══════ HERO ══════ -->
+<section class="hero" id="inicio">
+  <div class="hero-media">
+    <img src="https://images.unsplash.com/photo-1600334129128-685c5582fd35?w=2000&auto=format&fit=crop&q=85"
+         alt="Uaná Head Spa" class="hero-img" id="hero-img"/>
+    <div class="hero-veil"></div>
+  </div>
+  <div class="hero-copy">
+    <span class="eyebrow" data-i18n="hero.eyebrow">Head Spa &amp; Terapias — Beleza</span>
+    <h1 class="hero-h1">
+      <span data-i18n="hero.l1">where</span><br>
+      <em data-i18n="hero.l2">serenity</em><br>
+      <span data-i18n="hero.l3">awaits you</span>
+    </h1>
+    <p class="hero-body" data-i18n="hero.body">Um ritual de cuidado profundo para o couro cabeludo, os cabelos e a mente.</p>
+    <a href="#reservar" class="btn-primary" data-i18n="hero.cta">Agendar sessão</a>
+  </div>
+  <div class="hero-scroll-hint">
+    <div class="scroll-bar"><div class="scroll-fill"></div></div>
+    <span>scroll</span>
+  </div>
+</section>
+
+<!-- RIBBON -->
+<div class="ribbon" aria-hidden="true">
+  <div class="ribbon-track">
+    <span>Head Spa</span><span class="rdot">✦</span>
+    <span>Terapias Capilares</span><span class="rdot">✦</span>
+    <span>Rituals</span><span class="rdot">✦</span>
+    <span>Massagem Craniana</span><span class="rdot">✦</span>
+    <span>Detox Capilar</span><span class="rdot">✦</span>
+    <span>Beleza</span><span class="rdot">✦</span>
+    <span>Head Spa</span><span class="rdot">✦</span>
+    <span>Terapias Capilares</span><span class="rdot">✦</span>
+    <span>Rituals</span><span class="rdot">✦</span>
+    <span>Massagem Craniana</span><span class="rdot">✦</span>
+    <span>Detox Capilar</span><span class="rdot">✦</span>
+    <span>Beleza</span><span class="rdot">✦</span>
+  </div>
+</div>
+
+<!-- ══════ SOBRE ══════ -->
+<section class="sobre" id="sobre">
+  <div class="sobre-layout">
+    <div class="sobre-images fade-up">
+      <div class="img-frame img-frame--tall">
+        <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=1000&auto=format&fit=crop&q=80" loading="lazy" alt=""/>
+      </div>
+      <div class="img-frame img-frame--sq">
+        <img src="https://images.unsplash.com/photo-1591343395082-e120087004b4?w=800&auto=format&fit=crop&q=80" loading="lazy" alt=""/>
+        <div class="img-caption">Uaná — Head Spa</div>
+      </div>
+      <div class="sobre-float-tag">
+        <strong>+3</strong>
+        <span data-i18n="sobre.tag">anos de ritual</span>
+      </div>
+    </div>
+    <div class="sobre-text fade-up" style="transition-delay:.12s">
+      <span class="label" data-i18n="sobre.label">Nossa essência</span>
+      <h2 class="section-title" data-i18n="sobre.title">A slowdown<br><em>you deserve</em></h2>
+      <p data-i18n="sobre.p1">A Uaná nasceu de uma crença simples: o cuidado verdadeiro não acontece com pressa. Aqui, cada detalhe — a água na temperatura certa, os aromas, o toque — existe para que você se entregue completamente.</p>
+      <p data-i18n="sobre.p2">Inspiradas nas técnicas japonesas de Head Spa, combinamos rituais ancestrais com ingredientes naturais para tratar o couro cabeludo, os fios e a mente com a atenção que eles merecem.</p>
+      <div class="sobre-pills">
+        <span data-i18n="sobre.pill1">Ingredientes naturais</span>
+        <span data-i18n="sobre.pill2">Técnica japonesa</span>
+        <span data-i18n="sobre.pill3">Diagnóstico capilar</span>
+      </div>
+      <a href="#tratamentos" class="btn-outline" data-i18n="sobre.cta">Ver tratamentos</a>
+    </div>
+  </div>
+</section>
+
+<!-- ══════ TRATAMENTOS ══════ -->
+<section class="tratamentos" id="tratamentos">
+  <div class="wrap">
+    <div class="trat-header fade-up">
+      <span class="label" data-i18n="trat.label">O que oferecemos</span>
+      <h2 class="section-title" data-i18n="trat.title">Thoughtfully<br><em>curated rituals</em></h2>
+    </div>
+
+    <div class="trat-featured fade-up" style="transition-delay:.1s">
+      <div class="trat-featured-img">
+        <img src="assets/massagem com pedras.jpg" loading="lazy" alt=""/>
+      </div>
+      <div class="trat-featured-copy">
+        <span class="label" data-i18n="trat.feat.label">Head Spa — Destaque</span>
+        <h3 class="trat-title">Ritual <em>Premium</em></h3>
+        <p data-i18n="trat.feat.desc">Vapor de ozônio, esfoliação enzimática, ampola personalizada, massagem craniana profunda e finalização sedosa. <em>Saia sentindo-se completamente renovada.</em></p>
+        <div class="trat-meta"><span>90 min</span><span>R$ 280</span></div>
+        <a href="#reservar" class="btn-primary" data-i18n="trat.feat.cta">Reservar este ritual</a>
+      </div>
+    </div>
+
+    <div class="trat-carousel-wrap">
+      <div class="trat-carousel" id="trat-carousel">
+        <div class="trat-card">
+          <div class="trat-card-img"><img src="assets/mulher em banheira.jpg" loading="lazy" alt=""/></div>
+          <div class="trat-card-body">
+            <span class="trat-tag" data-i18n="tag.headspa">Head Spa</span>
+            <h4 data-i18n="trat.c1.name">Ritual Clássico</h4>
+            <p data-i18n="trat.c1.desc">Limpeza profunda, esfoliação e massagem com óleos essenciais.</p>
+            <div class="trat-card-foot"><span>60 min</span><span>R$ 180</span></div>
+          </div>
+        </div>
+        <div class="trat-card">
+          <div class="trat-card-img"><img src="assets/lavagem com escova.jpg" loading="lazy" alt=""/></div>
+          <div class="trat-card-body">
+            <span class="trat-tag" data-i18n="tag.headspa">Head Spa</span>
+            <h4 data-i18n="trat.c2.name">Detox Capilar</h4>
+            <p data-i18n="trat.c2.desc">Argila mineral, cromoterapia e hidratação nutritiva.</p>
+            <div class="trat-card-foot"><span>75 min</span><span>R$ 220</span></div>
+          </div>
+        </div>
+        <div class="trat-card">
+          <div class="trat-card-img"><img src="assets/ampola oleo.jpg" loading="lazy" alt=""/></div>
+          <div class="trat-card-body">
+            <span class="trat-tag" data-i18n="tag.terapia">Terapia</span>
+            <h4 data-i18n="trat.c3.name">Aromaterapia Capilar</h4>
+            <p data-i18n="trat.c3.desc">Blends exclusivos de óleos essenciais aplicados no couro cabeludo.</p>
+            <div class="trat-card-foot"><span>50 min</span><span>R$ 150</span></div>
+          </div>
+        </div>
+        <div class="trat-card">
+          <div class="trat-card-img"><img src="assets/lavagem com ampola.jpg" loading="lazy" alt=""/></div>
+          <div class="trat-card-body">
+            <span class="trat-tag" data-i18n="tag.beleza">Beleza</span>
+            <h4 data-i18n="trat.c4.name">Hidratação Intensiva</h4>
+            <p data-i18n="trat.c4.desc">Queratina vegetal, selamento das cutículas e brilho espelhado.</p>
+            <div class="trat-card-foot"><span>60 min</span><span>R$ 160</span></div>
+          </div>
+        </div>
+        <div class="trat-card">
+          <div class="trat-card-img"><img src="assets/mulheres no spa.jpg" loading="lazy" alt=""/></div>
+          <div class="trat-card-body">
+            <span class="trat-tag" data-i18n="tag.pacote">Pacote</span>
+            <h4 data-i18n="trat.c5.name">Ritual <em>Duo</em></h4>
+            <p data-i18n="trat.c5.desc">Dois Head Spas simultâneos com chá de boas-vindas.</p>
+            <div class="trat-card-foot"><span>60 min</span><span>R$ 320/dupla</span></div>
+          </div>
+        </div>
+        <div class="trat-card">
+          <div class="trat-card-img"><img src="assets/lavagem com agua.jpg" loading="lazy" alt=""/></div>
+          <div class="trat-card-body">
+            <span class="trat-tag" data-i18n="tag.pacote">Pacote</span>
+            <h4 data-i18n="trat.c6.name">Serenidade</h4>
+            <p data-i18n="trat.c6.desc">Head Spa Clássico + Aromaterapia + Hidratação.</p>
+            <div class="trat-card-foot"><span>2h30</span><span>R$ 390</span></div>
+          </div>
+        </div>
+      </div>
+      <button class="trat-arrow trat-arrow--l" id="trat-prev">&#8592;</button>
+      <button class="trat-arrow trat-arrow--r" id="trat-next">&#8594;</button>
+    </div>
+  </div>
+</section>
+
+<!-- QUOTE -->
+<section class="quote-break fade-up">
+  <blockquote data-i18n="quote">"At Uaná we seek to <em>slow down the pace of life</em>,<br>dedicating every session to self-care, stillness,<br>and the quiet art of feeling well."</blockquote>
+</section>
+
+<!-- ══════ ESPAÇO ══════ -->
+<section class="espaco" id="espaco">
+  <div class="wrap">
+    <div class="espaco-header fade-up">
+      <span class="label" data-i18n="espaco.label">O nosso espaço</span>
+      <h2 class="section-title" data-i18n="espaco.title">A sanctuary<br><em>for the senses</em></h2>
+    </div>
+    <div class="espaco-mosaic fade-up" style="transition-delay:.1s">
+      <div class="mosaic-a"><img src="assets/massagen.jpg" loading="lazy" alt=""/><div class="mosaic-label" data-i18n="espaco.m1">Sala de Rituais</div></div>
+      <div class="mosaic-b"><img src="assets/produtos.jpg" loading="lazy" alt=""/></div>
+      <div class="mosaic-c"><img src="assets/mulher piscina.jpg" loading="lazy" alt=""/><div class="mosaic-label" data-i18n="espaco.m2">Recepção</div></div>
+      <div class="mosaic-d"><img src="https://images.unsplash.com/photo-1560750588-73207b1ef5b8?w=800&auto=format&fit=crop&q=80" loading="lazy" alt=""/></div>
+    </div>
+    <div class="espaco-pillars">
+      <div class="pillar fade-up"><span class="pillar-num">01</span><h4 data-i18n="espaco.p1t">Ingredientes naturais</h4><p data-i18n="espaco.p1d">Cada produto é selecionado pela pureza.</p></div>
+      <div class="pillar fade-up" style="transition-delay:.08s"><span class="pillar-num">02</span><h4 data-i18n="espaco.p2t">Técnica japonesa</h4><p data-i18n="espaco.p2d">Rituais ancestrais com toque brasileiro.</p></div>
+      <div class="pillar fade-up" style="transition-delay:.16s"><span class="pillar-num">03</span><h4 data-i18n="espaco.p3t">Personalizado</h4><p data-i18n="espaco.p3d">Cada sessão é construída para você.</p></div>
+      <div class="pillar fade-up" style="transition-delay:.24s"><span class="pillar-num">04</span><h4 data-i18n="espaco.p4t">Espaço reservado</h4><p data-i18n="espaco.p4d">Da música à temperatura da água.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════ DEPOIMENTOS — CARROSSEL INFINITO ══════ -->
+<section class="depoimentos" id="depoimentos">
+  <div class="wrap">
+    <div class="dep-header fade-up">
+      <span class="label" data-i18n="dep.label">Love notes</span>
+      <h2 class="section-title" data-i18n="dep.title">What they<br><em>say about us</em></h2>
+    </div>
+  </div>
+
+  <div class="dep-stage">
+    <!-- A faixa contém cards individuais; JS clona para fazer loop infinito -->
+    <div class="dep-track" id="dep-track">
+      <div class="dep-card">
+        <div class="dep-stars">★★★★★</div>
+        <p class="dep-text" data-i18n="dep.d1">"A experiência mais reconfortante que já tive. O Ritual Premium parece que reseta a mente. Saí completamente renovada — os cabelos e a alma."</p>
+        <div class="dep-author"><span class="dep-name">Marina Oliveira</span><span class="dep-when">Ritual Premium · Mar 2025</span></div>
+      </div>
+      <div class="dep-card">
+        <div class="dep-stars">★★★★★</div>
+        <p class="dep-text" data-i18n="dep.d2">"Fui com a minha irmã no Ritual Duo e foi incrível. O ambiente é lindo, o atendimento impecável. Voltamos todo mês desde então."</p>
+        <div class="dep-author"><span class="dep-name">Ana Clara Ferreira</span><span class="dep-when">Ritual Duo · Fev 2025</span></div>
+      </div>
+      <div class="dep-card">
+        <div class="dep-stars">★★★★★</div>
+        <p class="dep-text" data-i18n="dep.d3">"Estava com queda intensa há meses. Três sessões de Aromaterapia Capilar e a diferença é visível. A equipe é atenciosa como nenhuma outra."</p>
+        <div class="dep-author"><span class="dep-name">Juliana Santos</span><span class="dep-when">Aromaterapia · Jan 2025</span></div>
+      </div>
+      <div class="dep-card">
+        <div class="dep-stars">★★★★★</div>
+        <p class="dep-text" data-i18n="dep.d4">"Nunca tinha vivido nada assim. Entrei ansiosa, saí em paz. O espaço, o aroma, o toque — tudo pensado para desacelerar de verdade."</p>
+        <div class="dep-author"><span class="dep-name">Camila Rezende</span><span class="dep-when">Ritual Clássico · Abr 2025</span></div>
+      </div>
+      <div class="dep-card">
+        <div class="dep-stars">★★★★★</div>
+        <p class="dep-text">"O cheiro, a iluminação, as mãos que me atenderam — foi como se o tempo tivesse parado só para mim. Voltarei sempre."</p>
+        <div class="dep-author"><span class="dep-name">Beatriz Melo</span><span class="dep-when">Detox Capilar · Mar 2025</span></div>
+      </div>
+      <div class="dep-card">
+        <div class="dep-stars">★★★★★</div>
+        <p class="dep-text">"Serviço impecável, ambiente acolhedor. O diagnóstico capilar foi revelador — entendi meu couro cabeludo de verdade pela primeira vez."</p>
+        <div class="dep-author"><span class="dep-name">Fernanda Costa</span><span class="dep-when">Diagnóstico Capilar · Fev 2025</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="dep-dots-row" id="dep-dots-row"></div>
+</section>
+
+<!-- ══════ LOJA ══════ -->
+<section class="loja" id="loja">
+  <div class="wrap">
+    <div class="loja-header fade-up">
+      <span class="label" data-i18n="loja.label">A boutique</span>
+      <h2 class="section-title" data-i18n="loja.title">Leve o ritual<br><em>para casa</em></h2>
+      <p data-i18n="loja.sub">Produtos selecionados para prolongar os benefícios das suas sessões.</p>
+    </div>
+    <div class="loja-grid">
+      <div class="produto fade-up">
+        <div class="produto-img"><img src="assets/oleo.jpg" loading="lazy" alt="Óleo Ritual"/><span class="produto-badge">Novo</span></div>
+        <div class="produto-info"><h4>Óleo Ritual</h4><span>Sérum nutritivo capilar</span><strong>R$ 89</strong></div>
+      </div>
+      <div class="produto fade-up" style="transition-delay:.07s">
+        <div class="produto-img"><img src="assets/mascara facial.jpg" loading="lazy" alt="Máscara Detox"/></div>
+        <div class="produto-info"><h4>Máscara Detox</h4><span>Argila mineral + aloe vera</span><strong>R$ 75</strong></div>
+      </div>
+      <div class="produto fade-up" style="transition-delay:.14s">
+        <div class="produto-img"><img src="assets/shampoo.jpg" loading="lazy" alt="Shampoo Uaná"/><span class="produto-badge">Favorito</span></div>
+        <div class="produto-info"><h4>Shampoo Uaná</h4><span>Limpeza suave e equilibrante</span><strong>R$ 65</strong></div>
+      </div>
+      <div class="produto fade-up" style="transition-delay:.21s">
+        <div class="produto-img"><img src="assets/presente.jpg" loading="lazy" alt="Kit Presente"/></div>
+        <div class="produto-info"><h4>Kit Presente</h4><span>Óleo + Máscara + Shampoo</span><strong>R$ 210</strong></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════ RESERVAR ══════ -->
+<section class="reservar" id="reservar">
+  <div class="reservar-layout fade-up">
+    <div class="reservar-text">
+      <span class="label" data-i18n="res.label">Agende a sua visita</span>
+      <h2 class="section-title" data-i18n="res.title">Reserve<br>o seu<br><em>momento</em></h2>
+      <p data-i18n="res.desc">Cada sessão começa com um diagnóstico personalizado. Preencha e nossa equipe confirma tudo para você.</p>
+      <div class="contatos">
+        <div class="contato-row"><span class="contato-lbl">Localização</span><span>Rua das Flores, 142 — Centro</span></div>
+        <div class="contato-row"><span class="contato-lbl">Telefone</span><span>(11) 99999-0000</span></div>
+        <div class="contato-row"><span class="contato-lbl">Horário</span><span>Seg–Sáb 9h–19h · Dom 10h–16h</span></div>
+        <div class="contato-row"><span class="contato-lbl">Instagram</span><a href="https://www.instagram.com/uanaheadspa/" target="_blank" rel="noopener">@uanaheadspa</a></div>
+      </div>
+    </div>
+    <form class="reservar-form" id="reservar-form" novalidate>
+      <div class="f-cols">
+        <div class="f-field">
+          <label data-i18n="form.nome">Nome</label>
+          <input name="nome" type="text" data-i18n-ph="form.nome.ph" placeholder="Seu nome" required/>
+        </div>
+        <div class="f-field">
+          <label data-i18n="form.tel">Telefone</label>
+          <input name="tel" type="tel" placeholder="(11) 99999-9999"/>
+        </div>
+      </div>
+      <div class="f-field">
+        <label data-i18n="form.email">E-mail</label>
+        <input name="email" type="email" data-i18n-ph="form.email.ph" placeholder="seu@email.com" required/>
+      </div>
+      <div class="f-field">
+        <label data-i18n="form.ritual">Ritual desejado</label>
+        <select name="ritual" id="f-ritual">
+          <option value="" disabled selected data-i18n="form.ritual.ph">Escolha um ritual</option>
+          <optgroup data-i18n-label="form.group.headspa" label="Head Spa">
+            <option data-i18n="form.opt.classico">Ritual Clássico — R$ 180</option>
+            <option data-i18n="form.opt.premium">Ritual Premium — R$ 280</option>
+            <option data-i18n="form.opt.detox">Detox Capilar — R$ 220</option>
+          </optgroup>
+          <optgroup data-i18n-label="form.group.terapias" label="Terapias">
+            <option data-i18n="form.opt.massagem">Massagem Craniana — R$ 130</option>
+            <option data-i18n="form.opt.aroma">Aromaterapia Capilar — R$ 150</option>
+          </optgroup>
+          <optgroup data-i18n-label="form.group.pacotes" label="Pacotes">
+            <option data-i18n="form.opt.serenidade">Serenidade — R$ 390</option>
+            <option data-i18n="form.opt.duo">Ritual Duo — R$ 320/dupla</option>
+          </optgroup>
+        </select>
+      </div>
+
+      <!-- Calendário de slots -->
+      <div class="f-field">
+        <label data-i18n="form.datahora">Data &amp; Horário</label>
+        <div id="calendar-container" class="cal-wrap"></div>
+        <input type="hidden" id="f-data-hidden" name="data"/>
+        <input type="hidden" id="f-slot-hidden" name="horario"/>
+      </div>
+
+      <div class="f-field">
+        <label data-i18n="form.obs">Notas</label>
+        <textarea name="obs" data-i18n-ph="form.obs.ph" placeholder="Conte-nos sobre as suas necessidades..."></textarea>
+      </div>
+      <button type="submit" class="btn-submit" id="btn-submit" data-i18n="form.submit">Enviar pedido de reserva</button>
+    </form>
+  </div>
+</section>
+
+<!-- ══════ FOOTER ══════ -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <span class="logo footer-logo">Uaná</span>
+        <p>Head Spa &amp; Terapias — Beleza.<br>Um espaço criado para desacelerar.</p>
+      </div>
+      <nav class="footer-nav">
+        <a href="#sobre">Sobre</a>
+        <a href="#tratamentos">Tratamentos</a>
+        <a href="#espaco">Espaço</a>
+        <a href="#loja">Loja</a>
+        <a href="#reservar">Reservar</a>
+      </nav>
+      <div class="footer-social">
+        <a href="https://www.instagram.com/uanaheadspa/" target="_blank" rel="noopener">Instagram</a>
+        <a href="#">WhatsApp</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2025 Uaná Head Spa &amp; Terapias.</span>
+      <span>Feito com cuidado</span>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>S
